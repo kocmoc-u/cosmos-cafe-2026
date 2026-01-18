@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Order - COSMOS CAFE</title>
+
+  <link rel="shortcut icon" href="./img/152px.png" />
+  <link rel="stylesheet" href="./css/normalize.css" />
+  <link rel="stylesheet" href="style_order.css" />
+</head>
+
+<body>
+  <main class="rod">
+    <div class="orderTop">
+      <div id="orderTitle" class="text1 button">ORDER</div>
+      <p id="orderSub" class="text0" style="text-align:center;margin-top:8px;"></p>
+    </div>
+
+    <form class="js-order-form" 
+          method="post" 
+          action="./thanks.html"
+          data-brewer="ワルシャワで買ったマキネッタ">
+      
+      <table class="orderForm">
+        <tr>
+          <td>NAME</td>
+          <td><input type="text" name="customerName" placeholder="USER NAME"></td>
+        </tr>
+
+        <tr>
+          <td>HOT OR ICED?</td>
+          <td>
+            <input type="radio" name="hotOrIced" id="hot" value="hot"><label for="hot">HOT</label>
+            <input type="radio" name="hotOrIced" id="iced" value="iced"><label for="iced">ICED</label>
+          </td>
+        </tr>
+
+        <tr>
+          <td>WITH SUGAR?</td>
+          <td>
+            <input type="radio" name="sugar" id="yes-sugar" value="yes"><label for="yes-sugar">YES</label>
+            <input type="radio" name="sugar" id="no-sugar" value="no"><label for="no-sugar">NO</label>
+          </td>
+        </tr>
+
+        <tr>
+          <td>WITH MILK?</td>
+          <td>
+            <input type="radio" name="milk" id="yes-milk" value="yes"><label for="yes-milk">YES</label>
+            <input type="radio" name="milk" id="no-milk" value="no"><label for="no-milk">NO</label>
+          </td>
+        </tr>
+      </table>
+
+      <div class="div_center">
+        <button class="order_button" type="submit" onClick="sound()">ORDER</button>
+      </div>
+
+      <audio id="sound-file" preload="auto">
+        <source src="./mp3/bell_2.1s.mp3" type="audio/mp3">
+      </audio>
+    </form>
+  </main>
+
+  <script src="./js/ofi.js"></script>
+  <script>objectFitImages();</script>
+
+  <script src="./js/sound.js"></script>
+  <!--  <script src="./js/jquery-3.6.0.min.js"></script>
+  <script src="./js/idou.js"></script>  -->
+
+  <!-- ★追加 -->
+<!--  <script src="./js/menu-data.js"></script> -->
+  <script src="./js/order.js"></script>
+</body>
+</html>
